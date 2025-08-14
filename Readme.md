@@ -7,7 +7,7 @@ We provide a tutorial about measuring Time difference
 
 `python_runtime.ipynb` 
 
-<a target="_blank" href="https://colab.research.google.com/github/GenAI-CUEE/Advanced-runtime-evaluation-tutorial/blob/master/python_runtime.ipynb">
+<a target="_blank" href="https://colab.research.google.com/github/GenAI-CUEE/EE208-runtime/blob/master/python_runtime.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
 </a>
  
